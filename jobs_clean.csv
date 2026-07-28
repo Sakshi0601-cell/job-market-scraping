@@ -1,0 +1,181 @@
+title,company,location,date_posted,month_posted,is_analyst_role
+SQL Developer,Baldwin-Christensen,"Pune, India",2026-02-09,2026-02,False
+Marketing Data Analyst,Graves-Watts,"Bangalore, India",2025-03-16,2025-03,True
+Data Engineer,"Salazar, Carr and Davis","Mumbai, India",2026-01-10,2026-01,False
+Reporting Analyst,Day-Nelson,"Bangalore, India",2026-06-04,2026-06,True
+Data Scientist,"Johnson, Price and Rivera","Bangalore, India",2025-03-30,2025-03,False
+BI Developer,Meyer-Meyers,Remote,2025-03-13,2025-03,False
+Data Scientist,Shea PLC,"Mumbai, India",2026-03-11,2026-03,False
+Data Analyst,"Mccann, Lopez and Johnson","Gurgaon, India",2025-05-07,2025-05,True
+Data Scientist,"Armstrong, Howard and Scott","Gurgaon, India",2025-03-05,2025-03,False
+Reporting Analyst,Barber Group,"Gurgaon, India",2026-02-11,2026-02,True
+Data Analyst,Walters Group,"Vadodara, India",2025-02-17,2025-02,True
+Data Engineer,"Zavala, Johnson and Bell","Pune, India",2025-10-24,2025-10,False
+BI Developer,"Fisher, Parker and Schwartz","Pune, India",2025-05-01,2025-05,False
+Reporting Analyst,Rowe Ltd,"Hyderabad, India",2025-07-05,2025-07,True
+Senior Data Analyst,Rich and Sons,"Gurgaon, India",2025-07-12,2025-07,True
+SQL Developer,Long and Sons,"Mumbai, India",2025-03-06,2025-03,False
+Reporting Analyst,Ramirez Ltd,"Bangalore, India",2025-07-30,2025-07,True
+Power BI Developer,Sullivan-Ryan,"Chennai, India",2026-03-14,2026-03,False
+SQL Developer,"Sharp, Richards and Jones","Ahmedabad, India",2026-04-10,2026-04,False
+SQL Developer,Garcia-Brown,"Hyderabad, India",2025-09-12,2025-09,False
+Business Analyst,Brown and Sons,"Vadodara, India",2025-03-25,2025-03,True
+Reporting Analyst,Ross-Perez,"Hyderabad, India",2026-06-22,2026-06,True
+Power BI Developer,Wilson Inc,"Delhi, India",2026-04-05,2026-04,False
+Junior Data Analyst,Gilbert Group,"Gurgaon, India",2025-03-16,2025-03,True
+Senior Data Analyst,Oliver-Torres,"Chennai, India",2026-03-05,2026-03,True
+Business Analyst,Foley Inc,"Delhi, India",2025-06-05,2025-06,True
+Power BI Developer,"Winters, Smith and Jackson",Remote,2025-02-10,2025-02,False
+Marketing Data Analyst,Mejia PLC,"Mumbai, India",2025-11-18,2025-11,True
+SQL Developer,Reed-Johnson,"Delhi, India",2026-05-24,2026-05,False
+Reporting Analyst,Pugh and Sons,"Ahmedabad, India",2025-03-12,2025-03,True
+Senior Data Analyst,Frey-Davis,"Hyderabad, India",2026-05-01,2026-05,True
+Financial Analyst,"Martinez, Fry and Martin","Mumbai, India",2025-03-04,2025-03,True
+Financial Analyst,"White, Hardy and Johnson","Hyderabad, India",2026-04-02,2026-04,True
+Junior Data Analyst,Mercer-Torres,Remote,2025-12-22,2025-12,True
+Data Analyst,Green-Hurley,"Ahmedabad, India",2025-12-30,2025-12,True
+Business Analyst,Page Group,"Gurgaon, India",2025-04-30,2025-04,True
+Power BI Developer,Tucker-Phillips,"Bangalore, India",2025-08-12,2025-08,False
+Junior Data Analyst,Oconnor-Hartman,"Pune, India",2025-09-11,2025-09,True
+BI Developer,Reilly-Sullivan,Remote,2026-05-24,2026-05,False
+Senior Data Analyst,"Fisher, Roberts and Andrews","Pune, India",2026-04-05,2026-04,True
+BI Developer,Castillo and Sons,"Chennai, India",2025-10-12,2025-10,False
+Business Analyst,"Kennedy, Forbes and Hill",Remote,2025-10-13,2025-10,True
+Financial Analyst,"Lucas, Harris and Johnson",Remote,2026-01-03,2026-01,True
+Marketing Data Analyst,"Todd, Mckenzie and Weaver",Remote,2025-08-25,2025-08,True
+Business Analyst,"Mcdonald, Martin and Adams","Mumbai, India",2025-06-30,2025-06,True
+Business Analyst,Walters Group,"Vadodara, India",2025-08-27,2025-08,True
+Data Analyst,"Turner, Kelley and Jordan","Ahmedabad, India",2025-07-06,2025-07,True
+Junior Data Analyst,Smith-White,"Hyderabad, India",2025-01-05,2025-01,True
+Business Analyst,Phillips Ltd,Remote,2026-01-14,2026-01,True
+Reporting Analyst,Neal PLC,"Gurgaon, India",2025-11-23,2025-11,True
+Business Analyst,"Garcia, Watson and Ortiz","Chennai, India",2025-02-25,2025-02,True
+Power BI Developer,Logan-Jones,"Chennai, India",2026-02-06,2026-02,False
+BI Developer,"Mahoney, Haley and Gillespie",Remote,2026-02-08,2026-02,False
+Senior Data Analyst,Martinez Ltd,"Ahmedabad, India",2026-02-15,2026-02,True
+Data Analyst,Hall PLC,"Vadodara, India",2025-03-10,2025-03,True
+Data Scientist,Watkins and Sons,"Ahmedabad, India",2025-06-16,2025-06,False
+Senior Data Analyst,Price Ltd,"Delhi, India",2025-02-23,2025-02,True
+Senior Data Analyst,Nguyen-Rowland,"Bangalore, India",2025-06-04,2025-06,True
+Data Engineer,"Walsh, Martinez and Bishop","Mumbai, India",2026-01-08,2026-01,False
+Reporting Analyst,Davis LLC,"Bangalore, India",2025-03-14,2025-03,True
+Data Scientist,Davis and Sons,"Gurgaon, India",2026-01-21,2026-01,False
+Business Analyst,Compton and Sons,"Hyderabad, India",2025-12-22,2025-12,True
+Reporting Analyst,Melendez-Henry,"Delhi, India",2026-05-01,2026-05,True
+Senior Data Analyst,"Bishop, Meadows and Andrade","Mumbai, India",2026-05-15,2026-05,True
+Power BI Developer,Holmes-Owens,"Ahmedabad, India",2026-05-11,2026-05,False
+Junior Data Analyst,Webb-Waller,"Mumbai, India",2025-05-28,2025-05,True
+Senior Data Analyst,Hardin Inc,"Delhi, India",2025-09-29,2025-09,True
+Power BI Developer,"Morris, Simpson and Bradford","Pune, India",2026-06-13,2026-06,False
+Data Analyst,Diaz-Hill,"Vadodara, India",2026-06-25,2026-06,True
+SQL Developer,"Bell, Ruiz and Cunningham","Pune, India",2025-01-28,2025-01,False
+Data Engineer,Salazar and Sons,"Hyderabad, India",2025-04-04,2025-04,False
+Financial Analyst,Hernandez and Sons,"Hyderabad, India",2026-06-15,2026-06,True
+SQL Developer,Gardner LLC,"Pune, India",2025-12-31,2025-12,False
+Data Scientist,Kim and Sons,"Chennai, India",2026-05-30,2026-05,False
+SQL Developer,Lynch Group,"Vadodara, India",2025-07-19,2025-07,False
+Data Scientist,Henry-Snyder,Remote,2025-08-21,2025-08,False
+Data Scientist,Brown Inc,"Chennai, India",2026-05-20,2026-05,False
+SQL Developer,"Riley, Avila and Stephens","Bangalore, India",2025-01-29,2025-01,False
+Junior Data Analyst,Hall Inc,"Ahmedabad, India",2025-09-23,2025-09,True
+Data Scientist,"Decker, Castillo and Davis","Gurgaon, India",2025-12-19,2025-12,False
+Power BI Developer,"Austin, Mckay and Tran","Delhi, India",2026-01-09,2026-01,False
+Senior Data Analyst,Anderson Inc,"Vadodara, India",2025-04-15,2025-04,True
+Data Scientist,Kennedy-Wallace,"Ahmedabad, India",2025-07-21,2025-07,False
+SQL Developer,Adams-West,"Vadodara, India",2026-05-10,2026-05,False
+Reporting Analyst,Fernandez Group,"Gurgaon, India",2025-01-02,2025-01,True
+Power BI Developer,"Roach, Durham and Smith","Delhi, India",2025-03-28,2025-03,False
+Marketing Data Analyst,Welch and Sons,"Mumbai, India",2026-02-02,2026-02,True
+Financial Analyst,"Ramos, Myers and Vega","Vadodara, India",2026-05-05,2026-05,True
+Business Analyst,Vega Ltd,Remote,2025-12-07,2025-12,True
+Senior Data Analyst,Barrett and Sons,Remote,2026-04-20,2026-04,True
+BI Developer,"Long, Williams and Stevens","Mumbai, India",2025-06-12,2025-06,False
+Business Analyst,"Hart, Warren and Robinson","Pune, India",2025-01-29,2025-01,True
+Business Analyst,"Long, Porter and Vasquez","Gurgaon, India",2026-04-22,2026-04,True
+Marketing Data Analyst,Miller-Smith,"Pune, India",2026-05-01,2026-05,True
+Marketing Data Analyst,"Stewart, Cruz and Brady","Delhi, India",2025-06-09,2025-06,True
+Data Engineer,Ferguson-Perez,"Chennai, India",2025-05-15,2025-05,False
+Data Analyst,"Hernandez, Wiley and Caldwell","Bangalore, India",2025-04-16,2025-04,True
+Data Engineer,Johnson Inc,"Pune, India",2026-03-21,2026-03,False
+Data Scientist,"Carter, Wolf and Miller","Vadodara, India",2025-01-29,2025-01,False
+Junior Data Analyst,"Francis, Gibbs and Brown","Vadodara, India",2025-10-27,2025-10,True
+Data Engineer,Rodriguez-Murphy,"Vadodara, India",2025-11-30,2025-11,False
+Junior Data Analyst,Edwards-Hodges,"Chennai, India",2026-03-06,2026-03,True
+Business Analyst,Hernandez-Lopez,"Bangalore, India",2025-12-29,2025-12,True
+Power BI Developer,"Costa, Lucas and Martin","Gurgaon, India",2026-06-14,2026-06,False
+BI Developer,Evans-Rhodes,"Chennai, India",2025-05-14,2025-05,False
+Data Engineer,Rios Group,"Pune, India",2026-06-21,2026-06,False
+Data Engineer,"Smith, Moore and Haley","Bangalore, India",2026-03-27,2026-03,False
+Business Analyst,"Green, Medina and Smith","Gurgaon, India",2025-01-05,2025-01,True
+Business Analyst,Smith-Hicks,"Pune, India",2025-05-25,2025-05,True
+Power BI Developer,Watson PLC,"Gurgaon, India",2025-05-04,2025-05,False
+Data Engineer,"Ortega, Lang and Murray","Bangalore, India",2025-11-30,2025-11,False
+Marketing Data Analyst,Warren Group,"Chennai, India",2026-06-28,2026-06,True
+Data Engineer,Hughes Inc,"Ahmedabad, India",2025-04-19,2025-04,False
+Data Engineer,"Bradley, Flores and Rhodes","Bangalore, India",2025-09-12,2025-09,False
+Data Scientist,Turner-Harper,"Hyderabad, India",2025-02-13,2025-02,False
+Senior Data Analyst,"Ramsey, White and Wilson","Chennai, India",2026-04-09,2026-04,True
+Data Engineer,Decker-Todd,"Bangalore, India",2025-03-06,2025-03,False
+Power BI Developer,Smith-Thomas,"Delhi, India",2026-06-02,2026-06,False
+Reporting Analyst,Yang-Novak,"Chennai, India",2025-07-24,2025-07,True
+Financial Analyst,"Swanson, Vasquez and Wright","Hyderabad, India",2026-04-09,2026-04,True
+Data Engineer,"Mullins, Malone and Rosales","Chennai, India",2026-05-05,2026-05,False
+Data Engineer,"Hubbard, Barnes and Knight","Vadodara, India",2026-06-20,2026-06,False
+Junior Data Analyst,Zamora PLC,"Chennai, India",2025-07-27,2025-07,True
+Power BI Developer,"Hill, Miller and Hughes","Pune, India",2026-03-03,2026-03,False
+Senior Data Analyst,Williams-Avila,Remote,2026-03-29,2026-03,True
+SQL Developer,Russell PLC,"Mumbai, India",2025-09-04,2025-09,False
+BI Developer,Chapman-Fernandez,"Mumbai, India",2025-08-06,2025-08,False
+Marketing Data Analyst,"Nelson, Bean and Wright","Hyderabad, India",2025-05-06,2025-05,True
+Business Analyst,Reynolds Ltd,"Delhi, India",2025-05-27,2025-05,True
+Junior Data Analyst,"Perez, Duffy and Gutierrez","Pune, India",2026-04-24,2026-04,True
+Data Scientist,"Pearson, Lane and Wolfe","Mumbai, India",2026-02-12,2026-02,False
+Power BI Developer,Delacruz-Crawford,"Pune, India",2025-08-18,2025-08,False
+Business Analyst,Gibbs PLC,Remote,2026-06-12,2026-06,True
+BI Developer,Marshall Inc,"Delhi, India",2026-03-08,2026-03,False
+Data Scientist,"Mendoza, Farrell and Stevenson","Delhi, India",2025-11-23,2025-11,False
+Senior Data Analyst,"Baxter, Espinoza and Mcgrath","Delhi, India",2025-01-20,2025-01,True
+SQL Developer,Stein-Frederick,"Chennai, India",2026-04-15,2026-04,False
+Power BI Developer,Kelly Inc,"Bangalore, India",2026-01-29,2026-01,False
+SQL Developer,"White, Johnson and Rios","Chennai, India",2025-10-30,2025-10,False
+Data Engineer,Williams Inc,"Mumbai, India",2025-04-26,2025-04,False
+Data Scientist,Russell Inc,"Mumbai, India",2025-03-28,2025-03,False
+Junior Data Analyst,"Simmons, Cummings and Wolfe","Hyderabad, India",2025-02-10,2025-02,True
+Business Analyst,Taylor-Watkins,"Hyderabad, India",2025-05-13,2025-05,True
+BI Developer,Mclaughlin Ltd,"Hyderabad, India",2026-02-20,2026-02,False
+Business Analyst,"Mendoza, Thomas and Thomas","Chennai, India",2026-06-12,2026-06,True
+Reporting Analyst,Olsen Group,"Ahmedabad, India",2025-12-01,2025-12,True
+Senior Data Analyst,Miller PLC,"Hyderabad, India",2025-02-28,2025-02,True
+Financial Analyst,"Buchanan, Holmes and Brooks","Pune, India",2026-03-12,2026-03,True
+Senior Data Analyst,Garza Inc,"Hyderabad, India",2025-01-18,2025-01,True
+Marketing Data Analyst,Jordan LLC,"Mumbai, India",2025-09-24,2025-09,True
+Senior Data Analyst,Hill-Black,"Gurgaon, India",2025-08-16,2025-08,True
+Senior Data Analyst,"Alexander, Lowe and Salazar","Hyderabad, India",2025-05-05,2025-05,True
+Power BI Developer,Ramos-Neal,"Bangalore, India",2025-12-14,2025-12,False
+Data Engineer,Sims-Thomas,Remote,2025-10-02,2025-10,False
+Reporting Analyst,Smith Ltd,"Pune, India",2025-02-14,2025-02,True
+Data Engineer,Mcclure LLC,"Vadodara, India",2025-04-23,2025-04,False
+Business Analyst,Whitaker and Sons,"Hyderabad, India",2025-02-21,2025-02,True
+Business Analyst,"Wright, Robles and Gonzalez","Vadodara, India",2025-11-16,2025-11,True
+Marketing Data Analyst,Curry and Sons,"Hyderabad, India",2026-06-28,2026-06,True
+Data Scientist,Coleman Group,"Hyderabad, India",2026-04-02,2026-04,False
+Data Engineer,"Anderson, Wyatt and Smith","Pune, India",2025-10-05,2025-10,False
+SQL Developer,Rodriguez-Walton,"Bangalore, India",2025-09-14,2025-09,False
+Data Analyst,West-Garcia,"Bangalore, India",2025-01-19,2025-01,True
+Financial Analyst,"Cunningham, Gamble and Harrison","Chennai, India",2025-07-14,2025-07,True
+Data Engineer,"Maldonado, Smith and Jones","Ahmedabad, India",2025-09-09,2025-09,False
+Power BI Developer,"Lopez, Burton and Mckinney","Mumbai, India",2026-03-19,2026-03,False
+Marketing Data Analyst,Weaver-Branch,"Ahmedabad, India",2026-02-07,2026-02,True
+Data Engineer,Walsh-Thomas,"Hyderabad, India",2025-08-09,2025-08,False
+Data Scientist,"Obrien, Jenkins and Marshall","Delhi, India",2025-07-23,2025-07,False
+Financial Analyst,"Lewis, Rose and Arroyo","Pune, India",2026-02-19,2026-02,True
+SQL Developer,Lee-Butler,"Bangalore, India",2025-05-13,2025-05,False
+Data Analyst,Gonzales LLC,"Mumbai, India",2025-09-19,2025-09,True
+BI Developer,Mercer-Boone,"Pune, India",2025-02-26,2025-02,False
+Senior Data Analyst,"Freeman, Sims and Boyd",Remote,2026-06-03,2026-06,True
+Marketing Data Analyst,Cunningham and Sons,"Hyderabad, India",2025-09-06,2025-09,True
+Financial Analyst,Collins Inc,"Hyderabad, India",2025-02-16,2025-02,True
+Power BI Developer,Mclean LLC,"Pune, India",2025-06-11,2025-06,False
+Junior Data Analyst,Kelly-Hammond,"Ahmedabad, India",2025-01-04,2025-01,True
+Junior Data Analyst,Rice Ltd,"Delhi, India",2025-12-03,2025-12,True
+Data Engineer,Mcbride-Wilson,"Delhi, India",2025-09-08,2025-09,False
